@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 245 100% 99%;
+  --foreground: 220 13% 18%;
+}
+
+.dark {
+  --background: 217 89% 12%;
+  --foreground: 0 0% 100%;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  @apply bg-white dark:bg-railway-blue text-gray-900 dark:text-white;
+}
+
+.card {
+  @apply rounded-lg border border-gray-200 dark:border-white/10 bg-white dark:bg-white/5 shadow-sm;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-md px-4 py-2 text-sm font-medium transition-colors;
+}
+.btn-primary {
+  @apply bg-railway-blue text-white hover:bg-railway-blue/90;
+}
+.btn-outline {
+  @apply border border-gray-300 dark:border-white/20 hover:bg-gray-50 dark:hover:bg-white/10;
+}
+
+.table {
+  @apply w-full text-left text-sm;
+}
+.table thead tr {
+  @apply bg-gray-50 dark:bg-white/5;
+}
+.table th, .table td {
+  @apply px-3 py-2 align-middle border-b border-gray-100 dark:border-white/10;
+}
+
+
